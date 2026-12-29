@@ -16,6 +16,7 @@
 
 ## ✨ Funcionalidades Principais
 
+- **🔄 Atualização Automática & Notas da Versão** — Verifica automaticamente novas releases no GitHub ao abrir (e a cada 4h), exibe as notas da versão formatadas, baixa com barra de progresso e inicia o instalador com 1 clique.
 - **🎯 Live Draft Coach (5 Rotas)** — Conecta automaticamente no Champ Select do LoL via LCU, detecta sua rota real (*Top, Jungle, Mid, ADC ou Suporte*), pontua sua pool e adapta **runas, feitiços e build de 6 slots + bota** em tempo real.
 - **🤖 Inteligência Artificial Integrada (Google Gemini)** — Analise drafts, gere builds meta e receba dicas ao vivo dentro da partida usando sua própria chave do Google AI Studio.
 - **🪟 Overlay Transparente In-Game** — HUD discreta (`Always-on-Top`) sobre a **Live Client Data API oficial da Riot (`2999`)**, mostrando CS/min, ouro, alertas de base/spike, inimigo mais forte e dicas rápidas da IA.
@@ -32,9 +33,10 @@
 
 ## 💻 Requisitos & Instalação
 
-1. Baixe o instalador **`RiftOS-Setup-2.0.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest).
+1. Baixe o instalador **`RiftOS-Setup-2.1.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest).
 2. Execute o instalador (cria atalho na Área de Trabalho e Menu Iniciar).
-3. Para usar o **Overlay In-Game**, configure o LoL em: **Vídeo → Modo de Janela → `Sem Moldura` (Borderless)**.
+3. A partir da **`v2.1.0`**, todas as próximas atualizações aparecem automaticamente dentro do próprio app com notas da versão e download com 1 clique!
+4. Para usar o **Overlay In-Game**, configure o LoL em: **Vídeo → Modo de Janela → `Sem Moldura` (Borderless)**.
 
 > *Nota sobre o Windows SmartScreen:* Como o instalador pessoal ainda não possui certificado EV pago, o Windows pode exibir "O Windows protegeu o computador". Clique em **Mais informações → Executar assim mesmo**.
 
