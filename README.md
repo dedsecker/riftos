@@ -17,8 +17,12 @@
 ## ✨ Funcionalidades Principais
 
 - **🔄 Atualização Automática & Notas da Versão** — Verifica automaticamente novas releases no GitHub ao abrir (e a cada 4h), exibe as notas da versão formatadas, baixa com barra de progresso e inicia o instalador com 1 clique.
+- **🌳 Jungle Command (Novo Módulo!)** — Mapa tático interativo de Summoner's Rift com **melhores paths de clear**, **pet de selva ao vivo (OP.GG)**, **previsão da rota do jungler inimigo por minuto**, **dedução de camps pelo CS inimigo**, **timers clicáveis de respawn**, progressão de Smite (`600/900/1200`) e **Plano de Matchup via IA**.
+- **🔴 Rift Scout · Jogo Ao Vivo (10 Jogadores)** — Puxa a partida ao vivo via **Riot Spectator-V5** com **bans**, **Elo médio dos times**, **2 feitiços**, **runas completas clicáveis**, **kit do campeão**, **Elo + PDL + WR%**, **maestria** e **tags táticas** (*Hot Streak*, *Mono*, *Main*, *Pouca Maestria*, *Smurf?*, *Alvo*) + análise 5v5 com IA.
+- **🪟 Overlay In-Game com 3 Abas (`Tático` · `Scouting` · `Timers`)** — Inclui mini-card Jungle ao vivo, scouting dos 10 jogadores sem sair do jogo e **timers de 1 clique** para Flash/Spell dos 5 inimigos e objetivos épicos.
+- **📈 Evolução Semanal de PDL & Backup JSON** — Gráfico histórico real de PDL acumulado semana a semana, **Relatório Semanal (7 dias)** com diagnóstico da IA, suporte rápido a **3ª conta Fresh / Anti-Stress** no Leapfrog e **Export/Import JSON** (sem exportar chaves de API).
+- **🛡️ Executável Blindado** — Build de produção sem sourcemaps e bundle Electron minificado/blindado (`-41%`).
 - **⚡ Meta Ao Vivo em Tempo Real (OP.GG Live · 173+ Campeões × 5 Rotas)** — As 3 trilhas principais (**Meta Atual**, **Maior Winrate** e **Off-Meta**) são buscadas ao vivo no patch atual com **Winrate**, **Pickrate**, **volume real de jogos**, **itens iniciais**, **1º recall**, **ordem de skills** e **counters reais** validados contra o Data Dragon oficial — atualiza automaticamente a cada patch!
-- **🎯 4ª Trilha Situacional + IA Estrita** — A 4ª trilha (*Situacional Draft/IA*) assimila os 10 campeões do lobby e usa **estritamente** o modelo Gemini escolhido por você em *Contas & Config* (sem trocar silenciosamente para outro modelo!).
 - **🎯 Live Draft Coach (5 Rotas)** — Conecta automaticamente no Champ Select do LoL via LCU, detecta sua rota real (*Top, Jungle, Mid, ADC ou Suporte*), pontua sua pool e adapta **runas, feitiços e build de 6 slots + bota** em tempo real.
 - **🤖 Inteligência Artificial Integrada (Google Gemini)** — Analise drafts, gere builds meta e receba dicas ao vivo dentro da partida com nomes reais dos itens, itens dos 5 inimigos, objetivos e suas **Regras Pessoais do Coach**.
 - **🪟 Overlay Transparente In-Game** — HUD discreta (`Always-on-Top`) sobre a **Live Client Data API oficial da Riot (`2999`)**, mostrando CS/min, ouro, dragões/torres/barões, alertas de base/spike, inimigo mais forte e dicas rápidas da IA.
@@ -35,7 +39,7 @@
 
 ## 💻 Requisitos & Instalação
 
-1. Baixe o instalador **`RiftOS-Setup-3.1.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(quem já está na `v2.1.0+` recebe automaticamente dentro do app!)*.
+1. Baixe o instalador **`RiftOS-Setup-4.0.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(quem já está na `v2.1.0+` recebe automaticamente dentro do app!)*.
 2. Execute o instalador (cria atalho na Área de Trabalho e Menu Iniciar).
 3. A partir da **`v2.1.0`**, todas as próximas atualizações aparecem automaticamente dentro do próprio app com notas da versão e download com 1 clique!
 4. Para usar o **Overlay In-Game**, configure o LoL em: **Vídeo → Modo de Janela → `Sem Moldura` (Borderless)**.
