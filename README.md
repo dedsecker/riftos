@@ -17,13 +17,14 @@
 ## ✨ Funcionalidades Principais
 
 - **🔄 Atualização Automática & Notas da Versão** — Verifica automaticamente novas releases no GitHub ao abrir (e a cada 4h), exibe as notas da versão formatadas, baixa com barra de progresso e inicia o instalador com 1 clique.
+- **🧬 3 Trilhas de Build Calibradas (Meta · Maior WR · Off-Meta Situacional)** — Toda recomendação no Draft, Arsenal e IA exibe **Winrate**, **Pickrate**, **quantidade de jogos analisados** e guardrails rígidos que impedem builds absurdas (ex.: zero Gume do Infinito na Kai'Sa).
 - **🎯 Live Draft Coach (5 Rotas)** — Conecta automaticamente no Champ Select do LoL via LCU, detecta sua rota real (*Top, Jungle, Mid, ADC ou Suporte*), pontua sua pool e adapta **runas, feitiços e build de 6 slots + bota** em tempo real.
-- **🤖 Inteligência Artificial Integrada (Google Gemini)** — Analise drafts, gere builds meta e receba dicas ao vivo dentro da partida usando sua própria chave do Google AI Studio.
-- **🪟 Overlay Transparente In-Game** — HUD discreta (`Always-on-Top`) sobre a **Live Client Data API oficial da Riot (`2999`)**, mostrando CS/min, ouro, alertas de base/spike, inimigo mais forte e dicas rápidas da IA.
-  - `Alt + Shift + O` → Mostrar / Ocultar Overlay
-  - `Alt + Shift + L` → Travar / Destravar cliques (Click-Through)
+- **🤖 Inteligência Artificial Integrada (Google Gemini)** — Analise drafts, gere builds meta e receba dicas ao vivo dentro da partida com nomes reais dos itens, itens dos 5 inimigos, objetivos e suas **Regras Pessoais do Coach**.
+- **🪟 Overlay Transparente In-Game** — HUD discreta (`Always-on-Top`) sobre a **Live Client Data API oficial da Riot (`2999`)**, mostrando CS/min, ouro, dragões/torres/barões, alertas de base/spike, inimigo mais forte e dicas rápidas da IA.
+  - `Ctrl + Shift + O` → Mostrar / Ocultar Overlay (personalizável + fallback automático)
+  - `Ctrl + Shift + L` → Travar / Destravar cliques (Click-Through)
 - **📊 Rastreador Automático de PDL Real** — Compara seu PDL antes e depois de cada ranqueada automaticamente e atualiza a média real de MMR da conta sem digitação.
-- **🔍 OP.GG Scout Pro & Raio-X de 10 Jogadores** — Placar completo (Time Azul vs Time Vermelho), barras de dano, `KP%`, visão, MVP/ACE, busca clicável por Riot ID, Solo/Duo, Flex, Maestrias e Partida Ao Vivo.
+- **🔍 Rift Scout — Raio-X, Radar GPI & Tags Táticas** — Radar hexagonal **GPI** estilo Mobalytics, **tags dinâmicas** estilo League of Graphs/Porofessor, distribuição por rota, parceiros frequentes (Duo), tabela completa de campeões, **teste direto da Riot API Key** com fallback LCU e placar completo de 10 jogadores (MVP/ACE, dano, visão, maestrias e partida ao vivo).
 - **🌳 Árvore de Runas Completa Aberta** — Edite qualquer runa primária, secundária ou fragmento com o visual completo do cliente e exporte com **1 clique** pro LoL.
 - **⚔️ Arsenal Universal (173+ campeões)** — Configure runas, feitiços e builds para qualquer campeão em qualquer rota.
 - **🛡️ Session Profile Switcher (Troca de Contas Segura)** — Alterne entre suas contas usando apenas os snapshots oficiais *"Manter Conectado"* do Riot Client (zero armazenamento ou injeção de senhas).
@@ -33,7 +34,7 @@
 
 ## 💻 Requisitos & Instalação
 
-1. Baixe o instalador **`RiftOS-Setup-2.1.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest).
+1. Baixe o instalador **`RiftOS-Setup-2.2.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(quem já está na `v2.1.0+` recebe automaticamente dentro do app!)*.
 2. Execute o instalador (cria atalho na Área de Trabalho e Menu Iniciar).
 3. A partir da **`v2.1.0`**, todas as próximas atualizações aparecem automaticamente dentro do próprio app com notas da versão e download com 1 clique!
 4. Para usar o **Overlay In-Game**, configure o LoL em: **Vídeo → Modo de Janela → `Sem Moldura` (Borderless)**.
