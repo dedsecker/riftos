@@ -1,0 +1,52 @@
+<div align="center">
+
+# ⚡ RiftOS
+
+**Tactical League of Legends Desktop OS — Todas as Rotas (Top, Jungle, Mid, ADC & Suporte)**
+
+[![Latest Release](https://img.shields.io/github/v/release/dedsecker/riftos?style=for-the-badge&color=0ac8b9&labelColor=070b14)](https://github.com/dedsecker/riftos/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-c89b3c?style=for-the-badge&labelColor=070b14)](https://github.com/dedsecker/riftos/releases/latest)
+[![Vanguard Safe](https://img.shields.io/badge/Vanguard-100%25%20Safe-10b981?style=for-the-badge&labelColor=070b14)](#segurança--vanguard)
+
+[**⬇️ Baixar RiftOS Setup (Windows x64)**](https://github.com/dedsecker/riftos/releases/latest)
+
+</div>
+
+---
+
+## ✨ Funcionalidades Principais
+
+- **🎯 Live Draft Coach (5 Rotas)** — Conecta automaticamente no Champ Select do LoL via LCU, detecta sua rota real (*Top, Jungle, Mid, ADC ou Suporte*), pontua sua pool e adapta **runas, feitiços e build de 6 slots + bota** em tempo real.
+- **🤖 Inteligência Artificial Integrada (Google Gemini)** — Analise drafts, gere builds meta e receba dicas ao vivo dentro da partida usando sua própria chave do Google AI Studio.
+- **🪟 Overlay Transparente In-Game** — HUD discreta (`Always-on-Top`) sobre a **Live Client Data API oficial da Riot (`2999`)**, mostrando CS/min, ouro, alertas de base/spike, inimigo mais forte e dicas rápidas da IA.
+  - `Alt + Shift + O` → Mostrar / Ocultar Overlay
+  - `Alt + Shift + L` → Travar / Destravar cliques (Click-Through)
+- **📊 Rastreador Automático de PDL Real** — Compara seu PDL antes e depois de cada ranqueada automaticamente e atualiza a média real de MMR da conta sem digitação.
+- **🔍 OP.GG Scout Pro & Raio-X de 10 Jogadores** — Placar completo (Time Azul vs Time Vermelho), barras de dano, `KP%`, visão, MVP/ACE, busca clicável por Riot ID, Solo/Duo, Flex, Maestrias e Partida Ao Vivo.
+- **🌳 Árvore de Runas Completa Aberta** — Edite qualquer runa primária, secundária ou fragmento com o visual completo do cliente e exporte com **1 clique** pro LoL.
+- **⚔️ Arsenal Universal (173+ campeões)** — Configure runas, feitiços e builds para qualquer campeão em qualquer rota.
+- **🛡️ Session Profile Switcher (Troca de Contas Segura)** — Alterne entre suas contas usando apenas os snapshots oficiais *"Manter Conectado"* do Riot Client (zero armazenamento ou injeção de senhas).
+- **🧭 Command Center & Anti-Tilt** — Sistema *Leapfrog* para múltiplas contas, teto diário de jogos, trava de *Stop-Loss* em `0–2` e *Micro-Review* de 30s.
+
+---
+
+## 💻 Requisitos & Instalação
+
+1. Baixe o instalador **`RiftOS-Setup-2.0.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest).
+2. Execute o instalador (cria atalho na Área de Trabalho e Menu Iniciar).
+3. Para usar o **Overlay In-Game**, configure o LoL em: **Vídeo → Modo de Janela → `Sem Moldura` (Borderless)**.
+
+> *Nota sobre o Windows SmartScreen:* Como o instalador pessoal ainda não possui certificado EV pago, o Windows pode exibir "O Windows protegeu o computador". Clique em **Mais informações → Executar assim mesmo**.
+
+---
+
+## Segurança & Vanguard
+
+- **100% compatível com Riot Vanguard**: não lê nem modifica memória do jogo, não automatiza gameplay e não injeta senhas.
+- Usa exclusivamente endpoints locais oficiais/tolerados (**LCU API** do cliente e **Live Client Data API** na porta `2999`) e a **Riot Developer API** quando configurada pelo usuário.
+
+---
+
+## Aviso Legal
+
+RiftOS não é endossado pela Riot Games e não reflete as visões ou opiniões da Riot Games ou de qualquer pessoa oficialmente envolvida na produção ou gerenciamento de propriedades da Riot Games. Riot Games e League of Legends são marcas comerciais ou marcas registradas da Riot Games, Inc.
