@@ -17,7 +17,8 @@
 ## ✨ Funcionalidades Principais
 
 - **🔄 Atualização Automática & Notas da Versão** — Verifica automaticamente novas releases no GitHub ao abrir (e a cada 4h), exibe as notas da versão formatadas, baixa com barra de progresso e inicia o instalador com 1 clique.
-- **🧬 3 Trilhas de Build Calibradas (Meta · Maior WR · Off-Meta Situacional)** — Toda recomendação no Draft, Arsenal e IA exibe **Winrate**, **Pickrate**, **quantidade de jogos analisados** e guardrails rígidos que impedem builds absurdas (ex.: zero Gume do Infinito na Kai'Sa).
+- **⚡ Meta Ao Vivo em Tempo Real (OP.GG Live · 173+ Campeões × 5 Rotas)** — As 3 trilhas principais (**Meta Atual**, **Maior Winrate** e **Off-Meta**) são buscadas ao vivo no patch atual com **Winrate**, **Pickrate**, **volume real de jogos**, **itens iniciais**, **1º recall**, **ordem de skills** e **counters reais** validados contra o Data Dragon oficial — atualiza automaticamente a cada patch!
+- **🎯 4ª Trilha Situacional + IA Estrita** — A 4ª trilha (*Situacional Draft/IA*) assimila os 10 campeões do lobby e usa **estritamente** o modelo Gemini escolhido por você em *Contas & Config* (sem trocar silenciosamente para outro modelo!).
 - **🎯 Live Draft Coach (5 Rotas)** — Conecta automaticamente no Champ Select do LoL via LCU, detecta sua rota real (*Top, Jungle, Mid, ADC ou Suporte*), pontua sua pool e adapta **runas, feitiços e build de 6 slots + bota** em tempo real.
 - **🤖 Inteligência Artificial Integrada (Google Gemini)** — Analise drafts, gere builds meta e receba dicas ao vivo dentro da partida com nomes reais dos itens, itens dos 5 inimigos, objetivos e suas **Regras Pessoais do Coach**.
 - **🪟 Overlay Transparente In-Game** — HUD discreta (`Always-on-Top`) sobre a **Live Client Data API oficial da Riot (`2999`)**, mostrando CS/min, ouro, dragões/torres/barões, alertas de base/spike, inimigo mais forte e dicas rápidas da IA.
@@ -34,7 +35,7 @@
 
 ## 💻 Requisitos & Instalação
 
-1. Baixe o instalador **`RiftOS-Setup-3.0.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(quem já está na `v2.1.0+` recebe automaticamente dentro do app!)*.
+1. Baixe o instalador **`RiftOS-Setup-3.1.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(quem já está na `v2.1.0+` recebe automaticamente dentro do app!)*.
 2. Execute o instalador (cria atalho na Área de Trabalho e Menu Iniciar).
 3. A partir da **`v2.1.0`**, todas as próximas atualizações aparecem automaticamente dentro do próprio app com notas da versão e download com 1 clique!
 4. Para usar o **Overlay In-Game**, configure o LoL em: **Vídeo → Modo de Janela → `Sem Moldura` (Borderless)**.
