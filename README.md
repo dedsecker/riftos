@@ -14,24 +14,24 @@
 
 ---
 
-## ✨ Funcionalidades Principais (v5.2.0 — Edição Universal)
+## ✨ Funcionalidades Principais (v5.3.0 — Edição Universal)
 
-- **⚡ NOVO na `v5.2.0`: Atualização Silenciosa em Segundo Plano + Notificação Automática** — O app verifica novas versões automaticamente ao iniciar (2,5s), a cada 15 minutos e ao voltar o foco para a janela, dispara notificação nativa do Windows e, ao clicar em **"Atualizar em Segundo Plano"**, baixa, instala silenciosamente (`/S`) e reinicia o RiftOS sozinho! *(Downloads disponíveis exclusivamente a partir da **`v4.2.0+`**.)*
-- **🔥 NOVO na `v5.2.0`: Feitiços Inimigos Sincronizados no Overlay (`Campos`)** — Cada inimigo exibe os **ícones oficiais das 2 spells reais** da partida com cooldown exato (`Flash 5:00`, `TP 5:00`, `Curar/Fantasma/Purificar/Exaust 4:00`, `Barreira/Ignite 3:00`, `Golpear 1:30`, `Marca 1:20`) e aviso de `~15s`.
-- **🎬 NOVO na `v5.2.0`: Miniplayer YouTube Flexível (Arrastar, Redimensionar & Expandir)** — Player embutido de **Clear da Jungle** e **Gameplay Completo (Matchup)** agora pode ser **movido pela tela**, **redimensionado livremente** no canto inferior direito e alternado entre os presets **`P` / `M` / `G`**.
-- **🔍 NOVO na `v5.2.0`: Rift Scout Carregando via Riot API por Padrão** — Ao abrir a aba Rift Scout, já consulta automaticamente sua conta pela Riot API (sem depender do histórico local estático).
-- **📋 Grade Completa (`173+` campeões) & Nicks Clicáveis p/ Rift Scout** — Live Draft Coach e Jungle Command exibem todos os campeões sem limite; nicks de **Pro Players (`ProBuilds.net`)** e **MonoChampions (`Lolalytics Leaderboard`)** abrem direto no **Rift Scout** com a última partida real do OTP.
-- **🗺️ Mapa RiftKit + Ícones Oficiais de Buffs/Mobs + Pins de Campeões** — Ícones circulares oficiais da CommunityDragon (**Blue, Red, Grompe, Lobos, Raptors, Krugs, Aronguejo, Dragão, Arauto, Larvas e Barão**) no mapa `map11.png` e nos timers do app e Overlay, mais ferramenta **`+ Campeão`** arrastável.
-- **🕵️ Estatísticas do Jungler Inimigo via Riot API no Overlay** — Elo, LP, WR%, maestria, KDA/CS médio dos últimos 5 jogos, streak e tags táticas direto no **Overlay In-Game** e no **Jungle Command**.
-- **🧼 Edição Universal Limpa + Sessão Persistente + Escala Nativa (`A-` / `A+`)** — Instalador zerado para distribuição, importação em 1 clique do LoL, persistência completa do Draft Coach e zoom nativo no app e Overlay.
-- **🎯 Arena de Treino Estilo LoLDodgeGame + Simulador do Arsenal + Loja do LoL** — Treine *Skillshot + Dodge*, *Kite* e *Smite `600/1000/1400`*; simule ouro/stats Lv `1..18`, importe direto na loja do LoL e fixe no Overlay.
+- **🎯 NOVO na `v5.3.0`: Live Draft Coach com Lanes Determinísticas & Bans + IA** — Aliados e inimigos mapeados estritamente pela posição oficial da Riot (sem chutes por classe!), botões rápidos `[T][J][M][A][S]` para ajustar lane inimiga em Ranked Champ Select, barra de **Bans Aliados/Inimigos ao vivo** (com alerta *Banindo agora...*) enviada também para análise do Gemini AI e snap automático às posições oficiais quando a partida começa.
+- **🤖 NOVO na `v5.3.0`: Overlay AI Modes (`Completa` | `Agora` | `Build` | `Fight`) + Itens Quebrados** — Escolha exatamente o foco da análise da IA (`actionNow` + `macroSteps`). Na aba **Arsenal**, checkmarks `✓` aparecem **apenas** para itens realmente no inventário em partida ao vivo, junto ao painel **"Itens Quebrados · Prioridade"** (componentes do próximo item com destaque dourado quando você tem ouro!).
+- **🛡️ NOVO na `v5.3.0`: Itens de Ward de Suporte (`3865 → 3869/3870/3871/3876/3877`)** — Sempre visíveis no **Live Draft Coach**, **Arsenal Universal**, **Overlay**, exportação na loja do LoL (bloco `Ward Suporte`) e análise da IA quando estiver jogando de **Suporte**.
+- **🏹 NOVO na `v5.3.0`: Módulo `ADC Command`** — Seletor Bot 2v2, **7 conceitos Challenger com diagramas** (*Triangulação, Harass, Tethering, Wave Control, Bounceback, Matchups 2v2 e Skirmishes*), mapa interativo RiftKit da Bot Lane, busca no YouTube de matchups `ADC vs ADC` / conceitos com miniplayer flutuante e Coach Gemini AI 2v2.
+- **🎬 NOVO na `v5.3.0`: Replays Oficiais (`.rofl`) dentro do App** — Disponível tanto no **Jungle Command** quanto no **ADC Command**: consulte status, baixe e assista replays do patch atual direto pela API oficial do Cliente do LoL — **100% Vanguard Safe**.
+- **🔎 NOVO na `v5.3.0`: Nicks Clicáveis no Scout & Critérios Calibrados (Mono / Smurf?)** — Clique em qualquer nick no **Overlay (`Scout`)**, placares de 10 jogadores, tabela de **Jogo Ao Vivo** ou **OP Score** para abrir direto no **Rift Scout**. **MonoChamp** apenas com **`>= 500k`** de maestria (`Main` entre `150k–499k`) e **Smurf?** apenas com **`>= 65% WR` em `>= 15` jogos** (ou conta `Lv <= 65` com **`>= 85% WR` em `>= 6` jogos**).
+- **🛒 NOVO na `v5.3.0`: Correção de Dimensão do Arsenal na Loja do LoL** — Schema oficial Riot (`preferredItemSlots: []`, sem `priority: true`, títulos sanitizados sem emojis e remoção de duplicatas locais) para a loja ingame renderizar sem bugs.
+- **⚡ Atualização Silenciosa em Segundo Plano + Notificação Automática** — Verificação automática ao iniciar, a cada 15 minutos e ao focar a janela, notificação nativa do Windows e instalação silenciosa (`/S`) com reinício automático! *(Downloads disponíveis exclusivamente a partir da **`v4.2.0+`**.)*
+- **🔥 Feitiços Inimigos Sincronizados no Overlay (`Campos`) & Miniplayer YouTube Flexível (`P`/`M`/`G`)** — Ícones oficiais das 2 spells reais com cooldown exato, mapa RiftKit com 11 ícones oficiais da CommunityDragon e player flutuante arrastável e redimensionável.
 - **🛡️ Executável Blindado & Vanguard Safe** — Bundle Electron minificado (`-42%`), zero sourcemaps e 100% compatível com Riot Vanguard.
 
 ---
 
 ## 💻 Requisitos & Instalação
 
-1. Baixe o instalador **`RiftOS-Setup-5.2.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(versões anteriores à `v4.2.0` foram removidas; quem já está na `v4.2.0+` recebe atualização automática silenciosa!)*.
+1. Baixe o instalador **`RiftOS-Setup-5.3.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(versões anteriores à `v4.2.0` foram removidas; quem já está na `v4.2.0+` recebe atualização automática silenciosa!)*.
 2. Execute o instalador (cria atalho na Área de Trabalho e Menu Iniciar).
 3. A partir da **`v2.1.0`**, todas as próximas atualizações aparecem automaticamente dentro do próprio app com notas da versão e download com 1 clique!
 4. Para usar o **Overlay In-Game**, configure o LoL em: **Vídeo → Modo de Janela → `Sem Moldura` (Borderless)**.
