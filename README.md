@@ -14,32 +14,28 @@
 
 ---
 
-## ✨ Funcionalidades Principais
+## ✨ Funcionalidades Principais (v5.0.0 — Edição Universal)
 
-- **🔄 Atualização Automática & Notas da Versão** — Verifica automaticamente novas releases no GitHub ao abrir (e a cada 4h), exibe as notas da versão formatadas, baixa com barra de progresso e inicia o instalador com 1 clique.
-- **🌳 Jungle Command (Novo Módulo!)** — Mapa tático interativo de Summoner's Rift com **melhores paths de clear**, **pet de selva ao vivo (OP.GG)**, **previsão da rota do jungler inimigo sincronizada ao relógio real da partida**, **CS inimigo automático**, **timers clicáveis de respawn**, progressão de Smite (`600/900/1200`) e **Plano de Matchup via IA**.
-- **🔴 Rift Scout · Jogo Ao Vivo + Timeline Match-V5** — Puxa partidas ao vivo via **Riot Spectator-V5** (10 players, bans, Elo médio, tags e maestria) e, em partidas finalizadas, traz **gráfico de vantagem de ouro minuto a minuto** + **mapa de abates, mortes e objetivos**!
-- **🪟 Overlay In-Game em 3 Abas + Alertas Sonoros Discretos** — Inclui mini-card Jungle ao vivo, scouting dos 10 jogadores, **timers de 1 clique** para Flash/Spell dos 5 inimigos e objetivos épicos + **alertas sonoros opcionais** (30s p/ objetivo, Flash inimigo e *Stop-Loss* `0–2`).
-- **📈 Evolução Semanal de PDL & Backup JSON** — Gráfico histórico real de PDL acumulado semana a semana, **Relatório Semanal (7 dias)** com diagnóstico da IA, suporte rápido a **3ª conta Fresh / Anti-Stress** no Leapfrog e **Export/Import JSON** (sem exportar chaves de API).
-- **🛡️ Executável Blindado** — Build de produção sem sourcemaps e bundle Electron minificado/blindado (`-41%`).
-- **⚡ Meta Ao Vivo Híbrido (`OP.GG + Lolalytics Live` · 173+ Campeões × 5 Rotas)** — Progressão real por slot (**`Core Build` | `Item 4` | `Item 5` | `Item 6`** com alternativas separadas por **`OU`**, **WR%** e **número exato de jogos**!), itens iniciais, 1º recall, ordem de skills e counters reais — zero itens alternativos de 1º slot repetidos no late game!
-- **🎯 Live Draft Coach (5 Rotas)** — Conecta automaticamente no Champ Select do LoL via LCU, detecta sua rota real (*Top, Jungle, Mid, ADC ou Suporte*), pontua sua pool e adapta **runas, feitiços e build de 6 slots + bota** em tempo real.
-- **🤖 Inteligência Artificial Integrada (Google Gemini)** — Analise drafts, gere builds meta e receba dicas ao vivo dentro da partida com nomes reais dos itens, itens dos 5 inimigos, objetivos e suas **Regras Pessoais do Coach**.
-- **🪟 Overlay Transparente In-Game** — HUD discreta (`Always-on-Top`) sobre a **Live Client Data API oficial da Riot (`2999`)**, mostrando CS/min, ouro, dragões/torres/barões, alertas de base/spike, inimigo mais forte e dicas rápidas da IA.
-  - `Ctrl + Shift + O` → Mostrar / Ocultar Overlay (personalizável + fallback automático)
-  - `Ctrl + Shift + L` → Travar / Destravar cliques (Click-Through)
-- **📊 Rastreador Automático de PDL Real** — Compara seu PDL antes e depois de cada ranqueada automaticamente e atualiza a média real de MMR da conta sem digitação.
-- **🔍 Rift Scout — Raio-X, Radar GPI & Tags Táticas** — Radar hexagonal **GPI** estilo Mobalytics, **tags dinâmicas** estilo League of Graphs/Porofessor, distribuição por rota, parceiros frequentes (Duo), tabela completa de campeões, **teste direto da Riot API Key** com fallback LCU e placar completo de 10 jogadores (MVP/ACE, dano, visão, maestrias e partida ao vivo).
-- **🌳 Árvore de Runas Completa Aberta** — Edite qualquer runa primária, secundária ou fragmento com o visual completo do cliente e exporte com **1 clique** pro LoL.
-- **⚔️ Arsenal Universal (173+ campeões)** — Configure runas, feitiços e builds para qualquer campeão em qualquer rota.
-- **🛡️ Session Profile Switcher (Troca de Contas Segura)** — Alterne entre suas contas usando apenas os snapshots oficiais *"Manter Conectado"* do Riot Client (zero armazenamento ou injeção de senhas).
-- **🧭 Command Center & Anti-Tilt** — Sistema *Leapfrog* para múltiplas contas, teto diário de jogos, trava de *Stop-Loss* em `0–2` e *Micro-Review* de 30s.
+- **🧼 Edição Universal Limpa + Sessão Persistente** — O instalador sai 100% zerado para qualquer usuário final (sem contas, pool ou caminhos pré-carregados). Inclui botões de 1 clique **"Importar Logada no LoL"** e **"+ Fresh / Anti-Stress (Logada)"**, além de persistência completa do **Live Draft Coach** (mesmo ao entrar em partida), filtros, modelos Gemini e status de validação das chaves.
+- **🔎 Escala Nativa do App & Overlay (`A-` / `A+`)** — Ajuste de zoom/fonte global no topo do app e nas Configurações, mais zoom nativo do Electron (`webFrame.setZoomFactor`) funcionando de verdade no Overlay in-game.
+- **🏆 Builds Ao Vivo `MonoChamp (1-Trick)` & `Pro Players` (`173+ Campeões × 5 Rotas`)** — Além de **Meta Atual**, **Maior WR** e **Off-Meta**, agora busca dados reais verificados de **MonoChampions** (`Lolalytics tier=1trick`) e **Pro Players** (`ProBuilds.net` + feed de partidas recentes de pros com KDA, time, runas, feitiços e itens).
+- **🌳 Jungle Command Estilo RiftKit + YouTube Clears (`< 2:55`) + Tracker 30s** — Mapa oficial **`map11.png`** com ferramentas de desenho, wards e pins de perigo; buscador automático no **YouTube** de clears do patch atual (`Start Red` / `Start Blue` / `Mais Rápido`); tempos calibrados para chegar antes do **Aronguejo (`2:55`)**; **Smite corrigido (`600 / 1000 / 1400`)**; e **Tracker sincronizado no Overlay** com alerta piscante + som **30s antes** de cada campo nascer!
+- **🎯 Arena de Treino Estilo LoLDodgeGame** — Modos **Skillshot + Dodge**, **Dodge Only (AoE)**, **Kite** e **Smite Contest (`600/1000/1400`)** com movimentação fiel por **clique direito** (animação verde do LoL), **`S`** (Stop), **`Q`** (skillshot no cursor) e **`F/D`** (Flash).
+- **🛠️ Simulador do Arsenal, Loja do LoL & Overlay Fixado** — Simule ouro total, atributos somados e stats do campeão do **Lv 1 ao 18**; filtre itens como na loja do LoL; **importe o arsenal direto na loja do LoL** (via LCU + `Recommended/*.json`); e **fixe o arsenal no Overlay** com checkmarks `✓` de itens já comprados!
+- **🏅 Rift Scout · Elos de Seasons Anteriores Automáticos** — Consulta automática de histórico de seasons anteriores no **OP.GG** (`S2025`, `S2024`, etc.), além de **Jogo Ao Vivo (`Spectator-V5`)**, **Timeline Match-V5** (ouro minuto a minuto e mapa de eventos), radar **GPI** e tags táticas.
+- **🧩 Ícones Oficiais de Fragmentos de Runas & Filtros Avançados** — Shards circulares oficiais da CommunityDragon, filtros na **Análise Estatística** (Campeão, Rota, Resultado, Tag) e **Codex (`Itens & Runas`)** com guias para todas as 5 rotas.
+- **📰 Patch Notes Oficial Corrigido** — Busca automática atualizada para o novo formato de URLs oficiais da Riot (`league-of-legends-patch-XX-YY-notes`), com opção de resumo via IA e feedback tátil em todos os botões.
+- **🔄 Atualização Automática & Executável Blindado** — Verifica novas releases no GitHub automaticamente, baixa com barra de progresso e instala com 1 clique. Build de produção sem sourcemaps e bundle Electron minificado (`-42%`).
+- **🎯 Live Draft Coach (5 Rotas)** — Conecta automaticamente no Champ Select via LCU, detecta sua rota real, mantém a seleção salva ao iniciar a partida, exibe resumos completos sem corte e abre o **path de construção** de qualquer item ao clicar.
+- **🤖 Inteligência Artificial Integrada (Google Gemini)** — Analise drafts, gere builds situacionais (4ª trilha da partida) e receba dicas ao vivo com fidelidade estrita ao modelo escolhido.
+- **🪟 Overlay Transparente In-Game em 4 Abas (`Tático`, `Arsenal`, `Campos`, `Scout`)** — HUD `Always-on-Top` sobre a **Live Client Data API (`2999`)**, com atalhos **`Ctrl+Shift+O`** (mostrar/ocultar) e **`Ctrl+Shift+L`** (travar/destravar cliques).
+- **🛡️ Session Profile Switcher & Command Center Anti-Tilt** — Troca segura via *"Manter Conectado"* do Riot Client, sistema *Leapfrog* multi-contas, *Stop-Loss* `0–2`, *Micro-Review* e **Backup JSON**.
 
 ---
 
 ## 💻 Requisitos & Instalação
 
-1. Baixe o instalador **`RiftOS-Setup-4.2.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(quem já está na `v2.1.0+` recebe automaticamente dentro do app!)*.
+1. Baixe o instalador **`RiftOS-Setup-5.0.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(quem já está na `v2.1.0+` recebe automaticamente dentro do app!)*.
 2. Execute o instalador (cria atalho na Área de Trabalho e Menu Iniciar).
 3. A partir da **`v2.1.0`**, todas as próximas atualizações aparecem automaticamente dentro do próprio app com notas da versão e download com 1 clique!
 4. Para usar o **Overlay In-Game**, configure o LoL em: **Vídeo → Modo de Janela → `Sem Moldura` (Borderless)**.
