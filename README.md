@@ -14,9 +14,10 @@
 
 ---
 
-## ✨ Funcionalidades Principais (v5.3.2 — Edição Universal)
+## ✨ Funcionalidades Principais (v5.4.0 — Edição Universal)
 
-- **🔒 NOVO na `v5.3.2`: Configurações Persistentes do LoL em 1 Clique (Modo Somente Leitura)** — Detecta automaticamente a pasta `Config` do League of Legends e permite **travar ou destravar** `PersistedSettings.json`, `game.cfg` e `input.ini` (juntos ou individualmente) direto em **Contas & Config**, mantendo câmera, voice, HUD e atalhos iguais em todas as contas — ou liberando para editar no Modo de Treino com 1 clique!
+- **👑 NOVO na `v5.4.0`: Tier List Meta ao Vivo (Lolalytics + OP.GG)** — Ranking em tempo real separado por **todas as 5 rotas (`Todas`, `Top`, `Jungle`, `Mid`, `ADC`, `Suporte`)**, **14 elos** (de *Todos os Elos* e *Ferro* até *Esmeralda+*, *Mestre+* e *Desafiante*) e **5 regiões** (`Global`, `BR`, `KR`, `EUW`, `NA`). Alternância entre **Tabela detalhada** (WR, delta, WR dos Mains/OTP, PR, BR, jogos e top 3 counters clicáveis) e **Quadro Visual `S+` → `D` estilo Mobalytics**, filtro **`Minha Pool`** e botão **`Draft`** em 1 clique!
+- **🔒 `v5.3.2`: Configurações Persistentes do LoL em 1 Clique (Modo Somente Leitura)** — Detecta automaticamente a pasta `Config` do League of Legends e permite **travar ou destravar** `PersistedSettings.json`, `game.cfg` e `input.ini` (juntos ou individualmente) direto em **Contas & Config**, mantendo câmera, voice, HUD e atalhos iguais em todas as contas — ou liberando para editar no Modo de Treino com 1 clique!
 - **🛠️ `v5.3.1`: Auto-Updater Silencioso 100% Corrigido** — Substituído o launcher `powershell.exe` (que abortava silenciosamente ao iniciar em modo oculto) por **`wscript.exe` UTF-16LE nativo**, com encerramento seguro de processos presos, suporte completo a **pastas de instalação personalizadas (`/D=`)** e **caminhos Unicode**, log diagnóstico em `%TEMP%\riftos-updater.log` e fallback automático se o spawn falhar.
 - **🎯 `v5.3.0`: Live Draft Coach com Lanes Determinísticas & Bans + IA** — Aliados e inimigos mapeados estritamente pela posição oficial da Riot (sem chutes por classe!), botões rápidos `[T][J][M][A][S]` para ajustar lane inimiga em Ranked Champ Select, barra de **Bans Aliados/Inimigos ao vivo** (com alerta *Banindo agora...*) enviada também para análise do Gemini AI e snap automático às posições oficiais quando a partida começa.
 - **🤖 NOVO na `v5.3.0`: Overlay AI Modes (`Completa` | `Agora` | `Build` | `Fight`) + Itens Quebrados** — Escolha exatamente o foco da análise da IA (`actionNow` + `macroSteps`). Na aba **Arsenal**, checkmarks `✓` aparecem **apenas** para itens realmente no inventário em partida ao vivo, junto ao painel **"Itens Quebrados · Prioridade"** (componentes do próximo item com destaque dourado quando você tem ouro!).
@@ -33,7 +34,7 @@
 
 ## 💻 Requisitos & Instalação
 
-1. Baixe o instalador **`RiftOS-Setup-5.3.2.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(versões anteriores à `v4.2.0` foram removidas; quem já está na **`v5.3.1`** recebe esta **`v5.3.2`** automaticamente via auto-updater silencioso!)*.
+1. Baixe o instalador **`RiftOS-Setup-5.4.0.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(versões anteriores à `v4.2.0` foram removidas; quem já está na **`v5.3.1+`** recebe esta **`v5.4.0`** automaticamente via auto-updater silencioso!)*.
 2. Execute o instalador (cria atalho na Área de Trabalho e Menu Iniciar).
 3. A partir da **`v2.1.0`**, todas as próximas atualizações aparecem automaticamente dentro do próprio app com notas da versão e download com 1 clique!
 4. Para usar o **Overlay In-Game**, configure o LoL em: **Vídeo → Modo de Janela → `Sem Moldura` (Borderless)**.
