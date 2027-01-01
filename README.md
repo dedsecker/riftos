@@ -14,9 +14,10 @@
 
 ---
 
-## ✨ Funcionalidades Principais (v5.3.1 — Edição Universal)
+## ✨ Funcionalidades Principais (v5.3.2 — Edição Universal)
 
-- **🛠️ HOTFIX `v5.3.1`: Auto-Updater Silencioso 100% Corrigido** — Substituído o launcher `powershell.exe` (que abortava silenciosamente ao iniciar em modo oculto) por **`wscript.exe` UTF-16LE nativo**, com encerramento seguro de processos presos, suporte completo a **pastas de instalação personalizadas (`/D=`)** e **caminhos Unicode**, log diagnóstico em `%TEMP%\riftos-updater.log` e fallback automático se o spawn falhar.
+- **🔒 NOVO na `v5.3.2`: Configurações Persistentes do LoL em 1 Clique (Modo Somente Leitura)** — Detecta automaticamente a pasta `Config` do League of Legends e permite **travar ou destravar** `PersistedSettings.json`, `game.cfg` e `input.ini` (juntos ou individualmente) direto em **Contas & Config**, mantendo câmera, voice, HUD e atalhos iguais em todas as contas — ou liberando para editar no Modo de Treino com 1 clique!
+- **🛠️ `v5.3.1`: Auto-Updater Silencioso 100% Corrigido** — Substituído o launcher `powershell.exe` (que abortava silenciosamente ao iniciar em modo oculto) por **`wscript.exe` UTF-16LE nativo**, com encerramento seguro de processos presos, suporte completo a **pastas de instalação personalizadas (`/D=`)** e **caminhos Unicode**, log diagnóstico em `%TEMP%\riftos-updater.log` e fallback automático se o spawn falhar.
 - **🎯 `v5.3.0`: Live Draft Coach com Lanes Determinísticas & Bans + IA** — Aliados e inimigos mapeados estritamente pela posição oficial da Riot (sem chutes por classe!), botões rápidos `[T][J][M][A][S]` para ajustar lane inimiga em Ranked Champ Select, barra de **Bans Aliados/Inimigos ao vivo** (com alerta *Banindo agora...*) enviada também para análise do Gemini AI e snap automático às posições oficiais quando a partida começa.
 - **🤖 NOVO na `v5.3.0`: Overlay AI Modes (`Completa` | `Agora` | `Build` | `Fight`) + Itens Quebrados** — Escolha exatamente o foco da análise da IA (`actionNow` + `macroSteps`). Na aba **Arsenal**, checkmarks `✓` aparecem **apenas** para itens realmente no inventário em partida ao vivo, junto ao painel **"Itens Quebrados · Prioridade"** (componentes do próximo item com destaque dourado quando você tem ouro!).
 - **🛡️ NOVO na `v5.3.0`: Itens de Ward de Suporte (`3865 → 3869/3870/3871/3876/3877`)** — Sempre visíveis no **Live Draft Coach**, **Arsenal Universal**, **Overlay**, exportação na loja do LoL (bloco `Ward Suporte`) e análise da IA quando estiver jogando de **Suporte**.
@@ -32,7 +33,7 @@
 
 ## 💻 Requisitos & Instalação
 
-1. Baixe o instalador **`RiftOS-Setup-5.3.1.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(versões anteriores à `v4.2.0` foram removidas; quem estiver na `v5.2.0` ou `v5.3.0` deve instalar esta `v5.3.1` **uma única vez** manualmente para ativar o novo updater silencioso!)*.
+1. Baixe o instalador **`RiftOS-Setup-5.3.2.exe`** na aba [**Releases**](https://github.com/dedsecker/riftos/releases/latest) *(versões anteriores à `v4.2.0` foram removidas; quem já está na **`v5.3.1`** recebe esta **`v5.3.2`** automaticamente via auto-updater silencioso!)*.
 2. Execute o instalador (cria atalho na Área de Trabalho e Menu Iniciar).
 3. A partir da **`v2.1.0`**, todas as próximas atualizações aparecem automaticamente dentro do próprio app com notas da versão e download com 1 clique!
 4. Para usar o **Overlay In-Game**, configure o LoL em: **Vídeo → Modo de Janela → `Sem Moldura` (Borderless)**.
